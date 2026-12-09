@@ -2,6 +2,8 @@
 
 An asyncio CLI that measures time-to-first-token (TTFT), decode throughput, inter-token latency, request rate, and process memory delta across one or more OpenAI-compatible chat-completions endpoints.
 
+Built in Python for local AI, LLM, and RAG engineering workflows—designed to run offline with deterministic tests and zero paid API dependencies.
+
 ## Problem
 
 LLM endpoints are judged by the experience they deliver, not only by their price. A provider can report a fast average latency while hiding a slow first token, and a local model can look quick until concurrency turns its decode loop into a queue. Generic load testers also miss the two measurements that matter most for streaming chat: the delay before useful text appears and the steady pace of tokens after it starts.
